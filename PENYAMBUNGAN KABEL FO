@@ -1,0 +1,15 @@
+LANGKAH-LANGKAH PENYAMBUNGAN KABEL FO
+1. Kupas jaket kabel FO
+   Gunakan stripper untuk membuka jaket luar dan coating hingga serat kaca terlihat.
+2. Bersihkan serat optik
+   Lap serat dengan tissue + alkohol isopropil agar bebas debu/minyak.
+3. Potong serat (cleaving)
+   Gunakan fiber cleaver untuk memotong serat dengan sudut presisi (±90°).
+4. Pasang ke fusion splicer
+   Letakkan kedua ujung serat di mesin splicer sesuai petunjuk.
+5. Proses penyambungan (fusion)
+   Mesin akan menyelaraskan lalu meleburkan serat dengan arc listrik.
+6. Lindungi sambungan
+   Pasang heat shrink sleeve, lalu panaskan di heater splicer.
+7. Uji hasil sambungan
+   Cek redaman (loss) dengan OPM atau VFL.
